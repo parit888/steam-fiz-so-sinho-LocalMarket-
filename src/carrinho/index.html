@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.0.1/mammoth.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navBar">
+        <div class="brand">
+            <img src="../../public/steamlogo.png" alt="Logo Steam" width="100px" height="auto">
+            <a class="nav-link" href="../loja/">STEAM</a>
+        </div>
+        <div class="nav-links">
+            <a class="seila" href="../loja">PRODUTOS</a>
+            <a class="seila" href="../carrinho">CARRINHO</a>
+        </div>
+        
+    </nav>
+    
+    <h1>CARRINHO</h1>
+    
+    <ul id="lista"></ul>
+
+    <div id="cart-actions">
+        <h3 id="total"></h3>
+        <button id="gerarBtn" class="btn-word" onclick="gerar()">GERAR PEDIDO</button>
+    </div>
+    
+    <p id="pedido">Pedido Gerado com Sucesso
+        <button id="sc" onclick="successClose()">Fechar</button>
+    </p>
+    <a href="../loja">Continuar Comprando</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
